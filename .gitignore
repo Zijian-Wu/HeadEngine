@@ -1,0 +1,7 @@
+/test_data*
+/weight_zoo*
+*.pyc
+/data_pool*
+/tmp*
+/.vscode*
+/docs*
