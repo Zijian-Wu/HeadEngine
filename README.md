@@ -2,7 +2,7 @@
 
 ![HeadEngine synthetic data teaser](assets/teaser.gif)
 
-**HeadEngine** is the synthetic data generation pipeline for the CVPR 2026 Highlight paper [UIKA: Fast Universal Head Avatar from Pose-Free Images](https://github.com/Zijian-Wu/UIKA).
+**HeadEngine** is the synthetic data generation pipeline for the CVPR 2026 Highlight paper [UIKA: Fast Universal Head Avatar from Pose-Free Images](https://github.com/ant-research/UIKA).
 
 It generates multi-view talking-head data and FLAME annotations from a synthetic
 identity. The main entry point is [`run_headengine.py`](run_headengine.py).
@@ -128,7 +128,7 @@ If you find this project useful, please cite:
 
 ## Acknowledgements
 
-HeadEngine is part of [UIKA](https://github.com/Zijian-Wu/UIKA) and builds on
+HeadEngine is part of [UIKA](https://github.com/ant-research/UIKA) and builds on
 [VHAP](https://github.com/ShenhanQian/VHAP), [SphereHead](https://github.com/lhyfst/SphereHead),
 [LivePortrait](https://github.com/KlingAIResearch/LivePortrait), and [VGGT](https://github.com/facebookresearch/vggt).
 
